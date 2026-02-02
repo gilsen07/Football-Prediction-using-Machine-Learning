@@ -1,0 +1,88 @@
+* {
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+}
+html { 
+  background: url('https://wallpaperaccess.com/full/1348783.jpg') no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  /*background-size: cover;*/
+  overflow: scroll;
+}
+ul{
+	display: flex;
+	width: 100%;
+	height: 5vh;
+	margin: auto;
+	max-width: 1000px;
+	justify-content: space-between;
+	text-align: center;
+}
+li {
+	padding: 1rem 2rem 1.15rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #ebebeb;
+	min-width: 80px;
+	margin: auto;
+}
+
+li:hover {
+  background-image: url('https://scottyzen.sirv.com/Images/v/button.png');
+  background-size: 100% 100%;
+  color: #27262c;
+  animation: spring 300ms ease-out;
+  text-shadow: 0 -1px 0 #ef816c;
+	font-weight: bold;
+}
+li:active {
+  transform: translateY(4px);
+}
+
+@keyframes spring {
+  15% {
+    -webkit-transform-origin: center center;
+    -webkit-transform: scale(1.2, 1.1);
+  }
+  40% {
+    -webkit-transform-origin: center center;
+    -webkit-transform: scale(0.95, 0.95);
+  }
+  75% {
+    -webkit-transform-origin: center center;
+    -webkit-transform: scale(1.05, 1);
+  }
+  100% {
+    -webkit-transform-origin: center center;
+    -webkit-transform: scale(1, 1);
+  }
+}
+ /* Split the screen in half */
+.split {
+  height: 100%;
+  width: 55%;
+  position: fixed;
+  z-index: 1;
+  top: 50;
+  overflow-x: scroll;
+  padding-top: 90px;
+}
+
+/* Control the left side */
+.left {
+  left: 10px;
+  /*background-color: #111;*/
+}
+
+/* Control the right side */
+.right {
+  left: 670px;
+  /*background-color: red;*/
+}
+#iden{
+  overflow: scroll;
+  height: 500px;
+}
+/* If you want the content centered horizontally and vertically*/ 

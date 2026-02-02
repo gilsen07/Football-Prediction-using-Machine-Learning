@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static',filename='/css/style.css')}}">
+</head>
+
+<body>
+  <h3>
+  <ul>
+  <a href="home.html"><li>Home</li></a>
+  <a href="index1.html"><li>Premier League Prediction</li></a>
+  <a href="laliga.html"><li>Spanish League Prediction</li></a>
+  <a href="playerprofile.html"><li>Player Profile</li></a>
+  <a href="leaguerankings.html"><li>League Rankings</li></a>
+  <a href="game.html"><li>Football Game</li></a>
+</ul>
+</h3>
+<!-- partial:index.partial.html -->
+<section class="container">
+<form action='/predict' method="post">
+    <div class="dropdown">
+<select name="team1" class="dropdown-select">
+    <option value="">Select…</option>
+      <option value="Arsenal">Arsenal</option>
+      <option value="Bournemouth">Bournemouth</option>
+      <option value="Brighton">Brighton</option>
+      <option value="Burnley">Burnley</option>
+      <option value="Cardiff">Cardiff</option>
+      <option value="Chelsea">Chelsea</option>
+      <option value="Crystal Palace">Crystal Palace</option>
+      <option value="Everton">Everton</option>
+      <option value="Fulham">Fulham</option>
+      <option value="Huddersfield">Huddersfield</option>
+      <option value="Leicester">Leicester</option>
+      <option value="Liverpool">Liverpool</option>
+      <option value="Man City">Manchester City</option>
+      <option value="Man United">Manchester United</option>
+      <option value="Newcastle">Newcastle</option>
+      <option value="Southampton">Southampton</option>
+      <option value="Tottenham">Tottenham Hotspur</option>
+      <option value="Watford">Watford</option>
+      <option value="West Ham">West Ham United</option>
+      <option value="Wolves">Wolverhampton Wanderers</option>
+</select> 
+</div>
+<div class="dropdown dropdown-dark">
+<select name="team2" class="dropdown-select">
+    <option value="">Select…</option>
+      <option value="Arsenal">Arsenal</option>
+      <option value="Bournemouth">Bournemouth</option>
+      <option value="Brighton">Brighton</option>
+      <option value="Burnley">Burnley</option>
+      <option value="Cardiff">Cardiff</option>
+      <option value="Chelsea">Chelsea</option>
+      <option value="Crystal Palace">Crystal Palace</option>
+      <option value="Everton">Everton</option>
+      <option value="Fulham">Fulham</option>
+      <option value="Huddersfield">Huddersfield</option>
+      <option value="Leicester">Leicester</option>
+      <option value="Liverpool">Liverpool</option>
+      <option value="Man City">Manchester City</option>
+      <option value="Man United">Manchester United</option>
+      <option value="Newcastle">Newcastle</option>
+      <option value="Southampton">Southampton</option>
+      <option value="Tottenham">Tottenham Hotspur</option>
+      <option value="Watford">Watford</option>
+      <option value="West Ham">West Ham United</option>
+      <option value="Wolves">Wolverhampton Wanderers</option>
+</select>
+</div>
+<br>
+<button type="submit">Predict Probability</button>
+</form>
+<br><br><h3><li>{{pred}}{{poo}}</li>
+</h3>
+<script src="{{ url_for('static',filename='app.js')}}"></script>
+
+</section>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> Prediction
+</head>
+
+<body>
+    <form action='/predict' method="post" class="col s12">
+      <b>Team 1</b>
+        <br>
+      <input placeholder="Team 1" name="team1" id="first_name" type="text" class="validate">
+        <b>Team 2 </b>
+          <input id="last_name" name="team2" placeholder="Team 2"  type="text" class="validate">
+          <button type="submit" class="btn-large waves-effect waves-light orange">Predict Probability</button>
+    </form>
+      <br>
+        {{pred}}<br>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" href="{{ url_for('static',filename='/css/home.css')}}">
+	<title>Home</title>
+</head>
+<body>
+<ul>
+	<a href="home.html"><li>Home</li></a>
+	<a href="index1.html"><li>Premier League Prediction</li></a>
+	<a href="laliga.html"><li>Spanish League Prediction</li></a>
+	<a href="playerprofile.html"><li>Player Profile</li></a>
+	<a href="leaguerankings.html"><li>League Rankings</li></a>
+	<a href="game.html"><li>Football Game</li></a>
+</ul>
+<br><br><br><br>
+ <div class="split left">
+  <div class="centered">
+  	<div>
+  	<h1 style="color: white;">Football News</h1><br>
+   <iframe src="https://www.thesun.co.uk/sport/football/" width="650" height="600" style="border: 2px solid blue;"></iframe></div>
+  </div>
+</div>
+
+<div class="split right">
+  <div class="centered">
+  	<h1 style="color: white;">Footballer On The Spotlight</h1><br>
+    <h2 style="color:white;text-align: justify;">{{f1}}<br></h2>
+    <img height="50%" width="50%" src="{{f2}}"><br>
+    <div id="iden"><h3 style="color:white;text-align: justify;">{{f3}}
+	</h3></div>
+  </div>
+</div>
+</body>
+</html>

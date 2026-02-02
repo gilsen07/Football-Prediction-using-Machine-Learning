@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Player Profile</title>
+  <link rel="stylesheet" href="{{ url_for('static',filename='/css/style.css')}}">
+  <script>
+function populate(s1,s2){
+  var s1 = document.getElementById(s1);
+  var s2 = document.getElementById(s2);
+  s2.innerHTML = "";
+  if(s1.value == "Barcelona"){
+    var optionArray = ["|","Lionel Messi|Lionel Messi","Ter Stegen|Ter Stegen","Antoine Griezmann|Antoine Griezmann","Sergio Busquets|Sergio Busquets","Luis Suarez|Luis Suarez","Gerard Pique|Gerard Pique","Jordi Alba |Jordi Alba ","Samuel Umtiti|Samuel Umtiti","Ivan Rakitic|Ivan Rakitic","Frenkie de Jong|Frenkie de Jong","Clement Lenglet|Clement Lenglet","Norberto Murara Neto|Norberto Murara Neto","Ousmane Dembele|Ousmane Dembele","Arthur Henrique Ramos Oliveira Melo|Arthur Henrique Ramos Oliveira Melo","Arturo Vidal|Arturo Vidal","Nelson Cabral Semedo|Nelson Cabral Semedo","Sergio Roberto Carnicer|Sergio Roberto Carnicer","HÃ©ctor Junior Firpo AdamÃ©s|HÃ©ctor Junior Firpo AdamÃ©s","Carles AleÃ±Ã¡ Castillo|Carles AleÃ±Ã¡ Castillo"];
+  } else if(s1.value == "Real Madrid"){
+    var optionArray = ["|","Eden Hazard|Eden Hazard","Luka Modric|Luka Modric","Sergio Ramos|Sergio Ramos","Thibaut Courtois|Thibaut Courtois","Toni Kroos|Toni Kroos","Carlos Casimiro|Carlos Casimiro","Karim Benzema|Karim Benzema","Isco|Isco","Daniel Carvajal Ramos|Daniel Carvajal Ramos","Raphael Varane|Raphael Varane","James Rodriguez|James Rodriguez","Marcelo Vieira da Silva|Marcelo Vieira da Silva","Gareth Bale|Gareth Bale","Luka Jovic|Luka Jovic","Marco Asensio Willemsen|Marco Asensio Willemsen","Jos Ignacio Fernandez Iglesias|Jos Ignacio Fernandez Iglesias","Alphonse Areola|Alphonse Areola","Ã‰der Gabriel MilitÃ£o|Ã‰der Gabriel MilitÃ£o"];
+  } else if(s1.value == "Manchester City"){
+    var optionArray = ["|","Kevin De Bruyne|Kevin De Bruyne","Sergio Aguero|Sergio Aguero","Ederson Moraes|Ederson Moraes","Raheem Sterling|Raheem Sterling","David Silva|David Silva","Bernardo Silva|Bernardo Silva","Aymeric Laporte|Aymeric Laporte","Fernandinho|Fernandinho","Leroy Sane|Leroy Sane","Rodrigo Hernandez|Rodrigo Hernandez","Joa Pedro Cavaco Cancelo|Joa Pedro Cavaco Cancelo","Riyad Mahrez|Riyad Mahrez","Kyle Walker|Kyle Walker","Alkay gundogan|Alkay gundogan","John Stones|John Stones","Nicolas Otamendi|Nicolas Otamendi","Gabriel Fernando de Jesus|Gabriel Fernando de Jesus","Benjamin Mendy|Benjamin Mendy","JosÃ© Ãngel Esmoris Tasende|JosÃ© Ãngel Esmoris Tasende","Oleksandr Zinchenko|Oleksandr Zinchenko"];
+  }
+  else if(s1.value == "Juventus"){
+    var optionArray = ["|","Cristiano Ronaldo|Cristiano Ronaldo","Giorgio Chiellini|Giorgio Chiellini","Paulo Dybala|Paulo Dybala","Wojciech Szczesny|Wojciech Szczesny","Leonardo Bonucci|Leonardo Bonucci","Miralem Pjanic|Miralem Pjanic","Matthijs de Ligt|Matthijs de Ligt","Alex Sandro Lobo Silva|Alex Sandro Lobo Silva","Blaise Matuidi|Blaise Matuidi","Gonzalo Higuain|Gonzalo Higuain","Douglas Costa de Souza|Douglas Costa de Souza","Mario Mandzukic|Mario Mandzukic","Federico Bernardeschi|Federico Bernardeschi","Adrien Rabiot|Adrien Rabiot","Juan Cuadrado|Juan Cuadrado","Aaron Ramsey|Aaron Ramsey"];
+  }
+  else if(s1.value == "Paris Saint Germain"){
+    var optionArray = ["|","Neymar Jr|Neymar Jr","Kylian Mbappe|Kylian Mbappe","Edinson Cavani|Edinson Cavani","Keylor Navas|Keylor Navas","Thiago Silva|Thiago Silva","Marquinhos|Marquinhos"];
+  }
+  else if(s1.value == "Atletico Madrid"){
+    var optionArray = ["|","Jan Oblak|Jan Oblak","Jose Gimenez|Jose Gimenez","Saul Niguez|Saul Niguez","Koke|Koke","Felipe Augusto de Almeida Monteiro|Felipe Augusto de Almeida Monteiro"];
+  }
+  else if(s1.value == "Liverpool"){
+    var optionArray = ["|","Mohamed Salah|Mohamed Salah","Virgil van Dijk|Virgil van Dijk","Alisson Becker|Alisson Becker","Sadio Mane|Sadio Mane","Roberto Firmino|Roberto Firmino"];
+  }
+  else if(s1.value == "Chelsea"){
+    var optionArray = ["|","N'Golo Kante|N'Golo Kante","Kepa Arrizabalaga|Kepa Arrizabalaga","Caesar Azpilicueta Tanco|Caesar Azpilicueta Tanco","Luiz Frello Filho Jorge|Luiz Frello Filho Jorge"];
+  }
+  else if(s1.value == "Tottenham"){
+    var optionArray = ["|","Harry Kane|Harry Kane","Christian Eriksen|Christian Eriksen","Hugo Lloris|Hugo Lloris","Son Heung-min|Son Heung-min","Toby Alderweireld|Toby Alderweireld"];
+  }
+  else if(s1.value == "Napoli"){
+    var optionArray = ["|","Kalidou Koulibaly|Kalidou Koulibaly","Lorenzo Insigne|Lorenzo Insigne","Dries Mertens|Dries Mertens","Allan Marques Loureiro|Allan Marques Loureiro","Kostas Manolas|Kostas Manolas"];
+  }
+  else if(s1.value == "Manchester United"){
+    var optionArray = ["|","David De Gea|David De Gea","Paul Pogba|Paul Pogba","Marcus Rashford|Marcus Rashford","Anthony Martial|Anthony Martial","Jesse Lingard|Jesse Lingard"];
+  }
+  else if(s1.value == "Bayern Munich"){
+    var optionArray = ["|","Robert Lewandowski|Robert Lewandowski","Manuel Neuer|Manuel Neuer","Thiago Alcantara|Thiago Alcantara","Joshua Kimmich|Joshua Kimmich","Thomas Muller|Thomas Muller"];
+  }
+  else if(s1.value == "Arsenal"){
+    var optionArray = ["|","Pierre-Emerick Aubameyang|Pierre-Emerick Aubameyang","Alexandre Lacazette|Alexandre Lacazette","Bernd Leno|Bernd Leno","Mesut ozil|Mesut ozil","Sokratis Papastathopoulos|Sokratis Papastathopoulos"];
+  }
+  else if(s1.value == "Borussia Dortmund"){
+    var optionArray = ["|","Marco Reus|Marco Reus","Mats Hummels|Mats Hummels","Roman Burki|Roman Burki","Axel Witsel|Axel Witsel","Jadon Sancho|Jadon Sancho","Julian Brandt|Julian Brandt"];
+  }
+  else if(s1.value == "Inter Milan"){
+    var optionArray = ["|","Diego Godín|Diego Godín","Samir Handanovic|Samir Handanovic","Milan Skriniar|Milan Skriniar","Romelu Lukaku|Romelu Lukaku","Stefan de Vrij|Stefan de Vrij"];
+  }
+  for(var option in optionArray){
+    var pair = optionArray[option].split("|");
+    var newOption = document.createElement("option");
+    newOption.value = pair[0];
+    newOption.innerHTML = pair[1];
+    s2.options.add(newOption);
+  }
+}
+</script>
+</head>
+
+<body>
+  <h3>
+  <ul>
+  <a href="home.html"><li>Home</li></a>
+  <a href="index1.html"><li>Premier League Prediction</li></a>
+  <a href="laliga.html"><li>Spanish League Prediction</li></a>
+  <a href="playerprofile.html"><li>Player Profile</li></a>
+  <a href="leaguerankings.html"><li>League Rankings</li></a>
+  <a href="game.html"><li>Football Game</li></a>
+</ul>
+</h3>
+<!-- partial:index.partial.html -->
+<section class="container">
+<form action='/profile' method="post">
+
+<h2 style='color: white;'> Choose Team:</h2>
+<select id="slct1" name="slct1" onchange="populate(this.id,'slct2')">
+  <option value=""></option>
+  <option value="Barcelona">Barcelona</option>
+  <option value="Real Madrid">Real Madrid</option>
+  <option value="Manchester City">Manchester City</option>
+  <option value="Juventus">Juventus</option>
+  <option value="Paris Saint Germain">Paris Saint Germain</option>
+  <option value="Atletico Madrid">Atletico Madrid</option>
+  <option value="Liverpool">Liverpool</option>
+  <option value="Chelsea">Chelsea</option>
+  <option value="Tottenham">Tottenham</option>
+  <option value="Napoli">Napoli</option>
+  <option value="Manchester United">Manchester United</option>
+  <option value="Bayern Munich">Bayern Munich</option>
+  <option value="Arsenal">Arsenal</option>
+  <option value="Borussia Dortmund">Borussia Dortmund</option>
+  <option value="Inter Milan">Inter Milan</option>
+</select>
+
+<h2 style="color: white;"> Choose Player:</h2>
+<select id="slct2" name="playername"></select>
+<br>
+
+  <!--<h2 style="color:white;">Enter Player Name</h2>
+  <input type="text" placeholder="Player Name" name="playername"><br><br>-->
+  <button type="submit">Show Profile</button>
+</form>
+<br><br>
+<br><br>
+<h2 style="color:white;"> 
+<table align="center">
+  <tr><td></td>
+    <td><img src="{{fifteen}}"></td></tr>
+  <tr><td>Name</td>
+    <td>{{first}}</td></tr>
+    <tr><td>Country</td>
+      <td>{{second}}</td></tr>
+      <tr><td>Position</td>
+    <td>{{third}}</td></tr>
+    <tr><td>Age</td>
+    <td>{{fourth}}</td></tr>
+    <tr><td>Rating</td>
+    <td>{{fifth}}</td></tr>
+    <tr><td>Club</td>
+    <td>{{sixth}}</td></tr>
+    <tr><td>Height</td>
+    <td>{{seventh}}</td></tr>
+    <tr><td>Foot</td>
+    <td>{{eighth}}</td></tr>
+    <tr><td>Pace</td>
+    <td>{{ninth}}</td></tr>
+    <tr><td>Passing</td>
+    <td>{{tenth}}</td></tr>
+    <tr><td>Shooting</td>
+    <td>{{eleven}}</td></tr>
+    <tr><td>Dribbling</td>
+    <td>{{tweleve}}</td></tr>
+    <tr><td>Defending</td>
+    <td>{{thirteen}}</td></tr>
+    <tr><td>Physical</td>
+    <td>{{fourteen}}</td></tr>
+</table>
+</h2>
+</section>
+</body>
+</html>

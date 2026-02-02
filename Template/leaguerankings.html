@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>League Rankings</title>
+  <link rel="stylesheet" href="{{ url_for('static',filename='/css/style.css')}}">
+</head>
+
+<body>
+  <h3>
+  <ul>
+  <a href="home.html"><li>Home</li></a>
+  <a href="index1.html"><li>Premier League Prediction</li></a>
+  <a href="laliga.html"><li>Spanish League Prediction</li></a>
+  <a href="playerprofile.html"><li>Player Profile</li></a>
+  <a href="leaguerankings.html"><li>League Rankings</li></a>
+</ul>
+</h3>
+<section class="container">
+<form action='/ranking' method="post">
+    <div class="dropdown">
+    <select name="league1" class="dropdown-select">
+    <option value="">Select League</option>
+    <option value="pl">English Premier League</option>
+    <option value="spl">La Liga</option>
+</select> 
+</div>
+<br>
+<button type="submit">Predict Rankings</button>
+</form>
+<script src="{{ url_for('static',filename='app.js')}}"></script>
+<br><br><br><br>
+<h2 style="color:white;"> 
+<table align="center">
+  <tr>
+    <td>1.</td>
+    <td>{{h1}}</td><td><img src="{{pic1}}"></td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td>{{h2}}</td><td><img src="{{pic2}}"></td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td>{{h3}}</td><td><img src="{{pic3}}"></td>
+  </tr>
+  <tr>
+    <td>4.</td>
+    <td>{{h4}}</td><td><img src="{{pic5}}"></td>
+  </tr>
+  <tr>
+    <td>5.</td>
+    <td>{{h5}}</td><td><img src="{{pic6}}"></td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td>{{h6}}</td><td><img src="{{pic7}}"></td>
+  </tr>
+  <tr>
+    <td>7.</td>
+    <td>{{h7}}</td><td><img src="{{pic8}}"></td>
+  </tr>
+  <tr>
+    <td>8.</td>
+    <td>{{h8}}</td><td><img src="{{pic9}}"></td>
+  </tr>
+  <tr>
+    <td>9.</td>
+    <td>{{h9}}</td><td><img src="{{pic10}}"></td>
+  </tr>
+  <tr>
+    <td>10.</td>
+    <td>{{h10}}</td><td><img src="{{pic11}}"></td>
+  </tr>
+  <tr>
+    <td>11.</td>
+    <td>{{h11}}</td><td><img src="{{pic12}}"></td>
+  </tr>
+  <tr>
+    <td>12.</td>
+    <td>{{h12}}</td><td><img src="{{pic13}}"></td>
+  </tr>
+  <tr>
+    <td>13.</td>
+    <td>{{h13}}</td><td><img src="{{pic14}}"></td>
+  </tr>
+  <tr>
+    <td>14.</td>
+    <td>{{h14}}</td><td><img src="{{pic15}}"></td>
+  </tr>
+  <tr>
+    <td>15.</td>
+    <td>{{h15}}</td><td><img src="{{pic16}}"></td>
+  </tr>
+  <tr>
+    <td>16.</td>
+    <td>{{h16}}</td><td><img src="{{pic17}}"></td>
+  </tr>
+  <tr>
+    <td>17.</td>
+    <td>{{h17}}</td><td><img src="{{pic18}}"></td>
+  </tr>
+  <tr>
+    <td>18.</td>
+    <td>{{h18}}</td><td><img src="{{pic18}}"></td>
+  </tr>
+  <tr>
+    <td>19.</td>
+    <td>{{h19}}</td><td><img src="{{pic19}}"></td>
+  </tr>
+  <tr>
+    <td>20.</td>
+    <td>{{h20}}</td><td><img src="{{pic20}}"></td>
+  </tr>
+</table>
+</h2>
+
+</section>
+</body>
+</html>

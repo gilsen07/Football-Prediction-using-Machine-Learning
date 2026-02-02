@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static',filename='/css/style.css')}}">
+</head>
+
+<body>
+  <h3>
+  <ul>
+  <a href="home.html"><li>Home</li></a>
+  <a href="index1.html"><li>Premier League Prediction</li></a>
+  <a href="laliga.html"><li>Spanish League Prediction</li></a>
+  <a href="playerprofile.html"><li>Player Profile</li></a>
+  <a href="leaguerankings.html"><li>League Rankings</li></a>
+  <a href="game.html"><li>Football Game</li></a>
+</ul>
+</h3>
+<!-- partial:index.partial.html -->
+<section class="container">
+<form action='/laliga' method="post">
+    <div class="dropdown">
+<select name="team1" class="dropdown-select">
+    <option value="">Select…</option>
+      <option value="Alaves">Alaves</option>
+      <option value="Ath Bilbao">Athletic Bilbao</option>
+      <option value="Ath Madrid">Atletico Madrid</option>
+      <option value="Barcelona">Barcelona</option>
+      <option value="Celta">Celta Vigo</option>
+      <option value="Eibar">Eibar</option>
+      <option value="Espanol">Espanyol</option>
+      <option value="Getafe">Getafe</option>
+      <option value="Granada">Granada</option>
+      <option value="Leganes">Leganes</option>
+      <option value="Levante">Levante</option>
+      <option value="Mallorca">Mallorca</option>
+      <option value="Osasuna">Osasuna</option>
+      <option value="Betis">Real Betis</option>
+      <option value="Real Madrid">Real Madrid</option>
+      <option value="Sociedad">Real Sociedad</option>
+      <option value="Sevilla">Sevilla</option>
+      <option value="Valencia">Valencia</option>
+      <option value="Valladolid">Valladolid</option>
+      <option value="Villarreal">Villarreal</option>
+</select> 
+</div>
+<div class="dropdown dropdown-dark">
+<select name="team2" class="dropdown-select">
+    <option value="">Select…</option>
+      <option value="Alaves">Alaves</option>
+      <option value="Ath Bilbao">Athletic Bilbao</option>
+      <option value="Ath Madrid">Atletico Madrid</option>
+      <option value="Barcelona">Barcelona</option>
+      <option value="Celta">Celta Vigo</option>
+      <option value="Eibar">Eibar</option>
+      <option value="Espanol">Espanyol</option>
+      <option value="Getafe">Getafe</option>
+      <option value="Granada">Granada</option>
+      <option value="Leganes">Leganes</option>
+      <option value="Levante">Levante</option>
+      <option value="Mallorca">Mallorca</option>
+      <option value="Osasuna">Osasuna</option>
+      <option value="Betis">Real Betis</option>
+      <option value="Real Madrid">Real Madrid</option>
+      <option value="Sociedad">Real Sociedad</option>
+      <option value="Sevilla">Sevilla</option>
+      <option value="Valencia">Valencia</option>
+      <option value="Valladolid">Valladolid</option>
+      <option value="Villarreal">Villarreal</option>
+</select>
+</div>
+<br>
+<button type="submit">Predict Probability</button>
+</form>
+<br><br><h3><li>{{pred}}{{poo}}</li></h3>
+<script src="{{ url_for('static',filename='app.js')}}"></script>
+
+</section>
+</body>
+</html>
